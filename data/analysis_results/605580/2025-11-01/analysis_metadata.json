@@ -1,0 +1,23 @@
+{
+  "stock_symbol": "605580",
+  "analysis_date": "2025-11-01",
+  "timestamp": "2025-11-01T19:07:34.343940",
+  "research_depth": "标准",
+  "analysts": [
+    "market",
+    "fundamentals"
+  ],
+  "status": "completed",
+  "reports_count": 9,
+  "report_types": [
+    "market_report",
+    "sentiment_report",
+    "news_report",
+    "fundamentals_report",
+    "investment_plan",
+    "trader_investment_plan",
+    "final_trade_decision",
+    "investment_debate_state",
+    "risk_debate_state"
+  ]
+}
